@@ -1,0 +1,80 @@
+# =========================
+# Build output
+# =========================
+/target/
+/build/
+*.jar
+*.war
+*.ear
+
+# =========================
+# Maven / Gradle
+# =========================
+.mvn/wrapper/maven-wrapper.jar
+!mvnw
+!mvnw.cmd
+
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradlew
+!gradlew.bat
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs
+# =========================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.springBeans
+
+# VS Code
+.vscode/
+
+# =========================
+# Spring Boot / Runtime
+# =========================
+application-local.yml
+application-local.properties
+application-dev.yml
+application-dev.properties
+
+# =========================
+# Secrets / env
+# =========================
+.env
+*.key
+*.pem
+*.crt
+
+# =========================
+# Test / coverage
+# =========================
+/coverage/
+*.exec
+*.lcov
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp

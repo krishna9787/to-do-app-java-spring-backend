@@ -1,0 +1,1 @@
+INSERT INTO users (id, username, password) VALUES (1001, 'krishna9787', '$2a$12$t15RfF/633ZU9XN6iTqsJ.aYgFBL/vcyxU96MjbpweVj.o6LhglhS')
